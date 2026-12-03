@@ -1,0 +1,5 @@
+{
+  "punch":  {"windup": 0.09, "active": 0.11, "recovery": 0.22, "damage": 7,  "reach": 0.44, "push": 0.06, "durability": 0.05},
+  "kick":   {"windup": 0.15, "active": 0.13, "recovery": 0.32, "damage": 10, "reach": 0.50, "push": 0.34, "durability": 0.08},
+  "weapon": {"windup": 0.13, "active": 0.13, "recovery": 0.28, "damage": 15, "reach": 0.60, "push": 0.12, "durability": 0.10}
+}

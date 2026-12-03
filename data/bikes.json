@@ -1,0 +1,17 @@
+[
+  {"id": "sparrow", "name": "Sparrow 250", "price": 0, "max_speed": 0.74, "accel": 0.92, "handling": 1.0,
+   "durability": 100, "power": 1.0, "color": [255, 120, 0],
+   "blurb": "A tough little starter bike. Forgiving, but slow on long straights."},
+  {"id": "hornet", "name": "Hornet 400", "price": 2500, "max_speed": 0.81, "accel": 1.0, "handling": 1.06,
+   "durability": 110, "power": 1.05, "color": [250, 210, 30],
+   "blurb": "Light and nimble. Great for weaving through traffic."},
+  {"id": "viper", "name": "Viper 600", "price": 6000, "max_speed": 0.88, "accel": 1.12, "handling": 1.04,
+   "durability": 120, "power": 1.1, "color": [40, 190, 80],
+   "blurb": "A proper sport bike. Quick off the line and through the bends."},
+  {"id": "thunder", "name": "Thunder 900", "price": 12000, "max_speed": 0.95, "accel": 1.22, "handling": 0.98,
+   "durability": 145, "power": 1.2, "color": [40, 110, 230],
+   "blurb": "Heavy and brutal. Shrugs off hits and hits back harder."},
+  {"id": "phantom", "name": "Phantom 1200", "price": 22000, "max_speed": 1.0, "accel": 1.34, "handling": 1.08,
+   "durability": 160, "power": 1.25, "color": [170, 40, 220],
+   "blurb": "The fastest thing on two wheels. Built to win championships."}
+]

@@ -1,0 +1,4 @@
+pygame-ce>=2.5.8
+# development only
+pytest>=8
+pyinstaller>=6.20

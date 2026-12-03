@@ -1,0 +1,279 @@
+{
+ "id": "sunset_coast",
+ "name": "Sunset Coast",
+ "theme": "coast",
+ "order": 1,
+ "difficulty": 1,
+ "seed": 101,
+ "laps": 1,
+ "rivals": 8,
+ "police": false,
+ "traffic": {
+  "count": 20,
+  "oncoming": 0.4,
+  "kinds": [
+   "sedan",
+   "sedan",
+   "compact",
+   "compact",
+   "van",
+   "pickup",
+   "truck"
+  ]
+ },
+ "prize": [
+  1000,
+  600,
+  300
+ ],
+ "sections": [
+  {
+   "enter": 40,
+   "hold": 90,
+   "leave": 30,
+   "curve": 0.0,
+   "hill": -12.2
+  },
+  {
+   "enter": 50,
+   "hold": 120,
+   "leave": 40,
+   "curve": 0.0,
+   "hill": 0.0
+  },
+  {
+   "enter": 50,
+   "hold": 90,
+   "leave": 30,
+   "curve": 0.0,
+   "hill": -14.4
+  },
+  {
+   "enter": 40,
+   "hold": 70,
+   "leave": 50,
+   "curve": -2.2,
+   "hill": 8.4
+  },
+  {
+   "enter": 30,
+   "hold": 40,
+   "leave": 30,
+   "curve": 2.2,
+   "hill": 0.0
+  },
+  {
+   "enter": 50,
+   "hold": 50,
+   "leave": 25,
+   "curve": 0.0,
+   "hill": 10.2
+  },
+  {
+   "enter": 30,
+   "hold": 40,
+   "leave": 30,
+   "curve": -2.1,
+   "hill": 0.0
+  },
+  {
+   "enter": 25,
+   "hold": 90,
+   "leave": 30,
+   "curve": 0.0,
+   "hill": 0.0
+  },
+  {
+   "enter": 40,
+   "hold": 120,
+   "leave": 50,
+   "curve": 0.0,
+   "hill": 0.0
+  },
+  {
+   "enter": 30,
+   "hold": 120,
+   "leave": 25,
+   "curve": -1.3,
+   "hill": 22.3
+  },
+  {
+   "enter": 25,
+   "hold": 120,
+   "leave": 50,
+   "curve": -2.8,
+   "hill": 0.0
+  },
+  {
+   "enter": 50,
+   "hold": 50,
+   "leave": 25,
+   "curve": 2.0,
+   "hill": 2.4
+  },
+  {
+   "enter": 40,
+   "hold": 90,
+   "leave": 25,
+   "curve": 0.0,
+   "hill": 0.0
+  },
+  {
+   "enter": 40,
+   "hold": 50,
+   "leave": 40,
+   "curve": 1.5,
+   "hill": 0.0
+  },
+  {
+   "enter": 40,
+   "hold": 50,
+   "leave": 25,
+   "curve": 0.0,
+   "hill": 0.0
+  },
+  {
+   "enter": 25,
+   "hold": 90,
+   "leave": 50,
+   "curve": -3.0,
+   "hill": -11.3
+  },
+  {
+   "enter": 40,
+   "hold": 70,
+   "leave": 25,
+   "curve": 2.0,
+   "hill": -4.8
+  },
+  {
+   "enter": 30,
+   "hold": 120,
+   "leave": 25,
+   "curve": 0.0,
+   "hill": 0.0
+  },
+  {
+   "enter": 30,
+   "hold": 40,
+   "leave": 30,
+   "curve": -2.1,
+   "hill": 0.0
+  },
+  {
+   "enter": 40,
+   "hold": 30,
+   "leave": 50,
+   "curve": -2.8,
+   "hill": 0.0
+  },
+  {
+   "enter": 30,
+   "hold": 50,
+   "leave": 50,
+   "curve": 1.9,
+   "hill": -12.2
+  }
+ ],
+ "scenery": {
+  "rules": [
+   {
+    "sprites": [
+     "palm0",
+     "palm1",
+     "palm2"
+    ],
+    "every": 5,
+    "offset": [
+     1.3,
+     2.4
+    ],
+    "chance": 0.75
+   },
+   {
+    "sprites": [
+     "bush0",
+     "bush1",
+     "bush2"
+    ],
+    "every": 7,
+    "offset": [
+     1.25,
+     3.2
+    ],
+    "chance": 0.5
+   },
+   {
+    "sprites": [
+     "house0",
+     "house1",
+     "house2"
+    ],
+    "every": 55,
+    "offset": [
+     2.3,
+     3.6
+    ],
+    "chance": 0.55,
+    "from": 0.15,
+    "to": 0.85
+   },
+   {
+    "sprites": [
+     "rock0",
+     "rock1"
+    ],
+    "every": 40,
+    "offset": [
+     1.6,
+     3.0
+    ],
+    "chance": 0.5
+   }
+  ],
+  "fixed": [
+   {
+    "sprite": "billboard0",
+    "at": 0.08,
+    "offset": 1.69
+   },
+   {
+    "sprite": "billboard1",
+    "at": 0.19,
+    "offset": -1.5
+   },
+   {
+    "sprite": "billboard3",
+    "at": 0.3,
+    "offset": 1.88
+   },
+   {
+    "sprite": "billboard5",
+    "at": 0.41,
+    "offset": -1.86
+   },
+   {
+    "sprite": "billboard0",
+    "at": 0.52,
+    "offset": 1.63
+   },
+   {
+    "sprite": "billboard1",
+    "at": 0.63,
+    "offset": -1.73
+   },
+   {
+    "sprite": "billboard3",
+    "at": 0.74,
+    "offset": 1.51
+   },
+   {
+    "sprite": "billboard5",
+    "at": 0.85,
+    "offset": -1.51
+   }
+  ],
+  "posts": true,
+  "signs": true
+ }
+}

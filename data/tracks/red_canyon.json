@@ -1,0 +1,294 @@
+{
+ "id": "red_canyon",
+ "name": "Red Canyon",
+ "theme": "desert",
+ "order": 3,
+ "difficulty": 3,
+ "seed": 303,
+ "laps": 1,
+ "rivals": 8,
+ "police": true,
+ "traffic": {
+  "count": 26,
+  "oncoming": 0.45,
+  "kinds": [
+   "sedan",
+   "sedan",
+   "compact",
+   "compact",
+   "van",
+   "pickup",
+   "truck"
+  ]
+ },
+ "prize": [
+  1500,
+  900,
+  450
+ ],
+ "sections": [
+  {
+   "enter": 50,
+   "hold": 50,
+   "leave": 50,
+   "curve": -2.0,
+   "hill": 16.7
+  },
+  {
+   "enter": 25,
+   "hold": 90,
+   "leave": 30,
+   "curve": -3.7,
+   "hill": 0.0
+  },
+  {
+   "enter": 25,
+   "hold": 50,
+   "leave": 30,
+   "curve": 0.0,
+   "hill": 8.0
+  },
+  {
+   "enter": 30,
+   "hold": 120,
+   "leave": 40,
+   "curve": -4.2,
+   "hill": 0.0
+  },
+  {
+   "enter": 40,
+   "hold": 70,
+   "leave": 30,
+   "curve": 1.4,
+   "hill": 0.0
+  },
+  {
+   "enter": 30,
+   "hold": 70,
+   "leave": 30,
+   "curve": -2.7,
+   "hill": -39.0
+  },
+  {
+   "enter": 30,
+   "hold": 40,
+   "leave": 30,
+   "curve": 2.7,
+   "hill": 0.0
+  },
+  {
+   "enter": 30,
+   "hold": 50,
+   "leave": 25,
+   "curve": -1.5,
+   "hill": -22.4
+  },
+  {
+   "enter": 25,
+   "hold": 120,
+   "leave": 25,
+   "curve": 0.0,
+   "hill": 0.0
+  },
+  {
+   "enter": 30,
+   "hold": 40,
+   "leave": 30,
+   "curve": 2.5,
+   "hill": 0.0
+  },
+  {
+   "enter": 30,
+   "hold": 120,
+   "leave": 30,
+   "curve": -2.7,
+   "hill": 7.0
+  },
+  {
+   "enter": 25,
+   "hold": 30,
+   "leave": 50,
+   "curve": 0.0,
+   "hill": -4.4
+  },
+  {
+   "enter": 50,
+   "hold": 70,
+   "leave": 25,
+   "curve": 2.5,
+   "hill": -18.3
+  },
+  {
+   "enter": 25,
+   "hold": 50,
+   "leave": 50,
+   "curve": -3.9,
+   "hill": 33.2
+  },
+  {
+   "enter": 25,
+   "hold": 70,
+   "leave": 30,
+   "curve": 0.0,
+   "hill": 0.0
+  },
+  {
+   "enter": 40,
+   "hold": 70,
+   "leave": 30,
+   "curve": 3.6,
+   "hill": 7.7
+  },
+  {
+   "enter": 30,
+   "hold": 70,
+   "leave": 40,
+   "curve": 2.0,
+   "hill": 29.0
+  },
+  {
+   "enter": 25,
+   "hold": 70,
+   "leave": 40,
+   "curve": 2.4,
+   "hill": 0.0
+  },
+  {
+   "enter": 25,
+   "hold": 70,
+   "leave": 30,
+   "curve": -2.4,
+   "hill": 15.0
+  },
+  {
+   "enter": 40,
+   "hold": 120,
+   "leave": 40,
+   "curve": 3.7,
+   "hill": -28.4
+  },
+  {
+   "enter": 50,
+   "hold": 30,
+   "leave": 25,
+   "curve": 0.0,
+   "hill": 38.0
+  },
+  {
+   "enter": 50,
+   "hold": 120,
+   "leave": 30,
+   "curve": 0.0,
+   "hill": 0.0
+  },
+  {
+   "enter": 40,
+   "hold": 50,
+   "leave": 50,
+   "curve": 2.6,
+   "hill": 0.0
+  },
+  {
+   "enter": 30,
+   "hold": 120,
+   "leave": 30,
+   "curve": 0.0,
+   "hill": 0.0
+  },
+  {
+   "enter": 25,
+   "hold": 90,
+   "leave": 30,
+   "curve": 0.0,
+   "hill": -11.5
+  }
+ ],
+ "scenery": {
+  "rules": [
+   {
+    "sprites": [
+     "cactus0",
+     "cactus1",
+     "cactus2"
+    ],
+    "every": 8,
+    "offset": [
+     1.3,
+     3.5
+    ],
+    "chance": 0.6
+   },
+   {
+    "sprites": [
+     "drybush0",
+     "drybush1",
+     "drybush2"
+    ],
+    "every": 5,
+    "offset": [
+     1.2,
+     3.6
+    ],
+    "chance": 0.5
+   },
+   {
+    "sprites": [
+     "redrock0",
+     "redrock1",
+     "redrock2"
+    ],
+    "every": 16,
+    "offset": [
+     1.4,
+     3.4
+    ],
+    "chance": 0.6
+   },
+   {
+    "sprites": [
+     "mesa0"
+    ],
+    "every": 110,
+    "offset": [
+     3.6,
+     5.0
+    ],
+    "chance": 0.6
+   }
+  ],
+  "fixed": [
+   {
+    "sprite": "billboard0",
+    "at": 0.08,
+    "offset": 1.42
+   },
+   {
+    "sprite": "billboard2",
+    "at": 0.19,
+    "offset": -1.88
+   },
+   {
+    "sprite": "billboard3",
+    "at": 0.3,
+    "offset": 1.5
+   },
+   {
+    "sprite": "billboard0",
+    "at": 0.41,
+    "offset": -1.9
+   },
+   {
+    "sprite": "billboard2",
+    "at": 0.52,
+    "offset": 1.87
+   },
+   {
+    "sprite": "billboard3",
+    "at": 0.63,
+    "offset": -1.53
+   }
+  ],
+  "posts": true,
+  "signs": true
+ }
+}

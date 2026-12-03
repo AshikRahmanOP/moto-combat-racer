@@ -1,0 +1,47 @@
+{
+  "coast": {
+    "sky_top": [62, 140, 230], "sky_bottom": [196, 228, 250], "fog": [196, 228, 250], "fog_density": 3.2,
+    "sun": [0.78, 0.18, 26, [255, 236, 170]], "clouds": [255, 255, 255],
+    "far": [120, 160, 190], "near": [70, 150, 80], "near_style": "hills",
+    "grass_light": [72, 172, 74], "grass_dark": [60, 158, 64],
+    "road_light": [112, 112, 116], "road_dark": [104, 104, 108],
+    "rumble_light": [245, 245, 245], "rumble_dark": [200, 40, 40],
+    "lane": [240, 240, 240], "center_line": [250, 200, 40], "night": false
+  },
+  "forest": {
+    "sky_top": [90, 150, 200], "sky_bottom": [205, 222, 226], "fog": [205, 222, 226], "fog_density": 4.5,
+    "clouds": [250, 250, 250],
+    "far": [96, 126, 140], "near": [34, 88, 56], "near_style": "trees",
+    "grass_light": [46, 120, 54], "grass_dark": [38, 108, 48],
+    "road_light": [98, 98, 102], "road_dark": [90, 90, 94],
+    "rumble_light": [240, 240, 240], "rumble_dark": [30, 30, 30],
+    "lane": [235, 235, 235], "center_line": [245, 196, 40], "night": false
+  },
+  "desert": {
+    "sky_top": [70, 130, 210], "sky_bottom": [250, 214, 170], "fog": [244, 210, 170], "fog_density": 3.0,
+    "sun": [0.25, 0.16, 30, [255, 240, 190]],
+    "far": [196, 120, 84], "far_style": "mesas", "near": [214, 170, 110], "near_style": "dunes",
+    "grass_light": [226, 192, 132], "grass_dark": [214, 178, 118],
+    "road_light": [120, 112, 108], "road_dark": [112, 104, 100],
+    "rumble_light": [245, 245, 245], "rumble_dark": [214, 90, 40],
+    "lane": [245, 240, 230], "center_line": [250, 200, 40], "night": false
+  },
+  "city": {
+    "sky_top": [16, 12, 40], "sky_bottom": [120, 50, 90], "fog": [60, 30, 66], "fog_density": 4.0,
+    "stars": true, "sun": [0.7, 0.16, 18, [240, 240, 220]], "moon": true,
+    "far": [40, 30, 70], "near": [30, 26, 50], "near_style": "city",
+    "grass_light": [58, 56, 66], "grass_dark": [52, 50, 60],
+    "road_light": [62, 60, 70], "road_dark": [56, 54, 64],
+    "rumble_light": [220, 220, 230], "rumble_dark": [200, 40, 120],
+    "lane": [230, 230, 240], "center_line": [250, 200, 60], "night": true
+  },
+  "mountain": {
+    "sky_top": [70, 70, 150], "sky_bottom": [250, 170, 130], "fog": [236, 170, 150], "fog_density": 3.6,
+    "sun": [0.5, 0.42, 34, [255, 200, 120]], "clouds": [255, 200, 190], "snow": true,
+    "far": [110, 90, 130], "near": [60, 80, 70], "near_style": "trees",
+    "grass_light": [86, 120, 80], "grass_dark": [76, 108, 72],
+    "road_light": [100, 98, 104], "road_dark": [92, 90, 96],
+    "rumble_light": [240, 240, 240], "rumble_dark": [60, 60, 200],
+    "lane": [236, 236, 236], "center_line": [250, 200, 40], "night": false
+  }
+}
